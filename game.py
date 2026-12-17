@@ -5,7 +5,7 @@ import pygame
 env  = gymnasium.make("Flappybird-v0",render_mode = "human",use_lider=True)
 
 obs, _ = env.reset()
-done = False
+done = False   
 
 pygame.init()
 screen = pygame.display.get_surface()
