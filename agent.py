@@ -129,7 +129,7 @@ class Agent:
 
                 self.optimize(mini_batch, policy_dqn, target_dqn)
 
-                # sync the network
+         
                 if steps > self.network_sync_rate:
                     target_dqn.load_state_dict(policy_dqn.state_dict())
                     steps = 0
