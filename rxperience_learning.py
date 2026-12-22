@@ -12,6 +12,6 @@ class ReplayMemory():
     def sample(self, sample_size):
         return random.sample(self.memory, sample_size)
 
-    # curr buffer size
+  
     def __len__(self):
         return len(self.memory)
