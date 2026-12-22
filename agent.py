@@ -134,7 +134,7 @@ class Agent:
                     target_dqn.load_state_dict(policy_dqn.state_dict())
                     steps = 0
 
-            # env.close() - manually stop
+        
 
     
     def optimize(self, mini_batch, policy_dqn, target_dqn):
