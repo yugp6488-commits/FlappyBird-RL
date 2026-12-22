@@ -74,7 +74,7 @@ class Agent:
             best_reward = float("-inf")
 
         else:
-            # best policy load
+          
             policy_dqn.load_state_dict(torch.load(self.MODEL_FILE))
             policy_dqn.eval()
 
