@@ -10,7 +10,6 @@ done = False
 pygame.init()
 screen = pygame.display.get_surface()
 
-
 while not done:
     action = 0
     for event in pygame.eveny.get():
@@ -18,7 +17,7 @@ while not done:
             done = True
         elif event.type == pygame.KEYDOWN:
             if event.key == pygame.K_SPACE:
-                action = 1
+                action = 1  
     state,reward,done,truncated,info = env.step(action)
     env.render()
 
