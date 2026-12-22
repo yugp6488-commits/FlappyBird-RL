@@ -15,7 +15,6 @@ The project solves the standard Q-Learning instability issues using two key tech
 *   `experience_replay.py`: The memory buffer data structure using `collections.deque`.
 *   `parameters.yaml`: The configuration file containing all hyperparameters (learning rate, epsilon decay, batch size, etc.).
 
-## Installation
 
 Ensure you have Python installed, then install the required dependencies:
 
